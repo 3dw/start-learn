@@ -296,15 +296,15 @@ div.hello
 
         .atproto-divider
 
-        h3.atproto-subsection-title 相關連結
+        h3.atproto-subsection-title 友站連結
         .atproto-link-grid
-          a.atproto-link-card(href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070059") 
-            span.atproto-link-text 高級中等以下教育階段非學校型態實驗教育實施條例
-          a.atproto-link-card(href="https://www.alearn.org.tw") 
-            span.atproto-link-text 自主學習促進會
-          a.atproto-link-card(href="https://galacticproject.notion.site/d7477db76ecd4ff3b453a39ba21d97ef") 
+          a.atproto-link-card(href="https://tobe-edu.org/map", target="_blank", rel="noopener noreferrer") 
+            span.atproto-link-text 台灣實驗教育地圖
+          a.atproto-link-card(href="https://galacticproject.notion.site/d7477db76ecd4ff3b453a39ba21d97ef", target="_blank", rel="noopener noreferrer") 
             span.atproto-link-text 星河計畫：自學生經驗匯流
-
+          a.atproto-link-card(href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070059", target="_blank", rel="noopener noreferrer") 
+            span.atproto-link-text 高級中等以下教育階段非學校型態實驗教育實施條例
+          
         .atproto-divider
 
         //- 組織信息區域
