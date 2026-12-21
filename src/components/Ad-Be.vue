@@ -3,7 +3,6 @@
   #ad
     a(href="https://www.alearn.org.tw", target="_blank", rel="noopener noreferrer")
       img.ad(src="/logo_recovered.jpg" alt="本站由自主學習促進會製作")
-      | 本站由自主學習促進會製作
 </template>
 
 <script>
@@ -36,7 +35,8 @@ export default {
 }
 
 .ad {
-  width: 3em;
+  height: 3em;
+  border-radius: 10px;
 }
 
 </style>
