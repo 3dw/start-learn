@@ -2,7 +2,7 @@
 .hello
   #ad
     a(href="https://www.alearn.org.tw", target="_blank", rel="noopener noreferrer")
-      img.ad(src="/ad-be.jpg" alt="本站由自主學習促進會製作")
+      img.ad(src="/logo_recovered.jpg" alt="本站由自主學習促進會製作")
       | 本站由自主學習促進會製作
 </template>
 
